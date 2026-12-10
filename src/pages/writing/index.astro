@@ -1,0 +1,7 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+import { getCollection } from "astro:content";
+const posts=(await getCollection("writing",({data})=>!data.draft)).sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
+---
+<MainLayout title="Writing"><section class="section"><div class="container"><p class="eyebrow">THE NOTEBOOK / WRITING</p><h1 class="display">Ideas in<br/>conversation.</h1><p class="muted intro">Thoughts, observations and explorations across the things that keep me curious.</p>{posts.length?<div class="items">{posts.map(post=><a href={`/writing/${post.id}/`}><p class="eyebrow">{post.data.category} · {post.data.pubDate.toLocaleDateString("en",{year:"numeric",month:"short",day:"numeric"})}</p><h2>{post.data.title}</h2><p>{post.data.description}</p></a>)}</div>:<div class="card empty-state"><p class="eyebrow">NO ENTRIES YET</p><h2>The notebook is open.</h2><p class="muted">The first articles will appear here when they're ready to publish.</p></div>}</div></section></MainLayout>
+<style>.display{font-size:clamp(3.5rem,9vw,8rem);margin:28px 0}.intro{max-width:540px;font-size:18px}.items{margin-top:60px;border-top:1px solid var(--color-line)}.items>a{display:block;padding:30px 0;border-bottom:1px solid var(--color-line)}.items h2{font:600 clamp(1.8rem,4vw,3rem) var(--font-display);margin:10px 0}.items p:not(.eyebrow){color:var(--color-muted)}</style>
