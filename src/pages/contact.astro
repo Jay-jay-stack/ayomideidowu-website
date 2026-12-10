@@ -1,0 +1,6 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import { site } from "../data/site";
+---
+<MainLayout title="Contact"><section class="section"><div class="container contact"><p class="eyebrow">OPEN CHANNEL / CONTACT</p><h1 class="display">Good ideas<br/>start somewhere.</h1><p class="lead">For thoughtful conversations, collaborations and interesting questions, find me on my social channels.</p>{site.socials.map(item=><a href={item.url} target="_blank" rel="noopener noreferrer">{item.label} ↗</a>)}<p class="eyebrow note">A dedicated contact email will be added here.</p></div></section></MainLayout>
+<style>.contact{max-width:850px}.display{font-size:clamp(3.5rem,9vw,8rem);margin:28px 0}.lead{font-size:20px;color:var(--color-muted);max-width:600px;margin-bottom:50px}.contact>a{display:block;padding:18px 0;border-bottom:1px solid var(--color-line);font:600 1.7rem var(--font-display)}.note{margin-top:40px}</style>
