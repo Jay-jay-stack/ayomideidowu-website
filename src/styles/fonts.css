@@ -1,0 +1,2 @@
+/* Add self-hosted WOFF2 font files here before launch. System fallbacks keep the site readable. */
+@font-face{font-family:"Bricolage Grotesque";src:local("Bricolage Grotesque");font-display:swap}@font-face{font-family:"Instrument Sans";src:local("Instrument Sans");font-display:swap}@font-face{font-family:"JetBrains Mono";src:local("JetBrains Mono");font-display:swap}
