@@ -2,16 +2,18 @@
 
 A personal publication and creative portfolio built with Astro.
 
-## Project status
+## Current status
 
-The initial Astro starter is being prepared locally. This repository is the source repository for the site.
+The initial website source is committed. It includes the responsive homepage, About, Writing, Projects, Creative Works and Contact pages; Markdown content collections; social links; and the visual foundation.
 
-## Planned stack
+The first local production build has **not yet been verified** because dependency installation did not complete in the current environment. Run the checks below before connecting production hosting.
 
-- Astro
+## Stack
+
+- Astro 5
 - Markdown content collections for writing and projects
-- Static deployment on Vercel
-- Custom responsive design system
+- Static deployment intended for Vercel
+- Custom responsive CSS design system
 
 ## Local development
 
@@ -20,7 +22,7 @@ npm install
 npm run dev
 ```
 
-## Build
+## Production build
 
 ```bash
 npm run build
@@ -29,8 +31,8 @@ npm run preview
 
 ## Domain
 
-The intended production domain is https://ayomideidowu.com.
+Intended production domain: https://ayomideidowu.com
 
 ## Content policy
 
-Only verified projects, writing, creative work, and current progress should be published. Empty states are intentional until real content is ready.
+Only verified writing, projects, creative work, and current progress should be published. Empty states are intentional until real content is ready. A dedicated contact email and self-hosted font files are still to be added.
